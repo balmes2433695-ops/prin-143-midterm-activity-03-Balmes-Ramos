@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<movie xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com movie.xsd">
+    <genre>Romance</genre>
+    <rating>9</rating>
+    <releaseDate>2025-06-10</releaseDate>
+    <title>50 First Dates</title>
+    <views>50000000</views>
+</movie>

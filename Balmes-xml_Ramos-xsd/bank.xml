@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<bank xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com bank.xsd">
+    <recipientId>1234567890</recipientId>
+    <recipientName>Eryn Balmes</recipientName>
+    <transactionDate>2026-03-22</transactionDate>
+    <transactionId>0987654321</transactionId>
+    <withdrawedAmount>15000.00</withdrawedAmount>
+</bank>
